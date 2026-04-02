@@ -1,0 +1,399 @@
+:root {
+  --sb-bg: #003f78;
+  --sb-bg-dark: #002d57;
+  --sb-color: #E5EAEE;
+  --sb-muted: rgba(255, 255, 255, 0.65);
+  --sb-divider: rgba(255, 255, 255, 0.15);
+
+  --main-bg: white;
+  --main-color: #222;
+  --main-muted: #666;
+  --main-header-color: #003f78;
+  --main-divider: #ddd;
+
+  font-family: Roboto, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.page {
+  width: 210mm;
+  /*min-height: 297mm;*/
+  height: 297mm; /* <--- Change Back if more than 1 Page*/
+  overflow: hidden;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 2.2fr;
+  background: white;
+}
+
+/* ── SIDEBAR ── */
+
+#sidebar {
+  background: var(--sb-bg);
+  color: var(--sb-color);
+  display: flex;
+  flex-direction: column;
+  grid-column: 1;
+}
+
+#name {
+  background: var(--sb-bg-dark);
+  padding: 12mm 8mm 10mm 8mm;
+}
+
+#name h1 {
+  font-size: 20pt;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+#name p {
+  font-size: 8.5pt;
+  font-weight: 300;
+  margin-top: 2mm;
+  color: var(--sb-muted);
+}
+
+#sidebar > div:not(#name) {
+  padding: 4mm 8mm;
+  border-top: 1px solid var(--sb-divider);
+}
+
+#sidebar h2 {
+  font-size: 10pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 3mm;
+  color: var(--sb-color);
+}
+
+#sidebar h3 {
+  font-size: 7.5pt;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--sb-muted);
+  margin-top: 2.5mm;
+  margin-bottom: 1mm;
+}
+
+#sidebar p,
+#sidebar li,
+#sidebar a {
+  font-size: 8.5pt;
+  line-height: 1.4;
+  color: var(--sb-color);
+  text-decoration: none;
+  margin: 0 0 1mm 0;
+}
+
+#sidebar ul {
+  list-style: disc;
+  padding-left: 4mm;
+}
+
+#sidebar ul li {
+  margin-bottom: 1mm;
+}
+
+/* Programming bars */
+.programmingbox {
+  margin-bottom: 2mm;
+}
+
+.programmingbox p {
+  font-size: 8.5pt;
+  margin-bottom: 1mm;
+}
+
+.programmingbar {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+}
+
+.programmingbar-fill {
+  height: 100%;
+  background: var(--sb-color);
+  border-radius: 2px;
+}
+
+.level-1 { width: 20%; }
+.level-2 { width: 40%; }
+.level-3 { width: 60%; }
+.level-4 { width: 80%; }
+.level-5 { width: 100%; }
+
+/* Languages */
+.language-table {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 1mm;
+  column-gap: 2mm;
+  align-items: center;
+}
+
+.language-name {
+  font-size: 8.5pt;
+  color: var(--sb-color);
+}
+
+.language-fluency {
+  font-size: 8pt;
+  color: var(--sb-muted);
+  text-align: right;
+}
+
+/* Profiles */
+.profile-entry {
+  margin-bottom: 2mm;
+}
+
+.profile-network {
+  font-size: 7.5pt;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--sb-muted);
+}
+
+.profile-name {
+  font-size: 8.5pt;
+  font-weight: 500;
+  color: var(--sb-color);
+}
+
+.profile-name a {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+}
+
+.profile-name img {
+  height: 1em;
+  width: 1em;
+  vertical-align: middle;
+  filter: brightness(0) invert(1); /* macht SVG weiss */
+}
+
+/* ── MAIN ── */
+
+#main {
+  background: var(--main-bg);
+  color: var(--main-color);
+  padding: 8mm 10mm 8mm 8mm;
+  grid-column: 2;
+}
+
+#summary {
+  margin-bottom: 4mm;
+}
+
+#summary blockquote {
+  font-size: 9pt;
+  line-height: 1.5;
+  color: var(--main-muted);
+  border: none;
+  padding: 0;
+  font-style: normal;
+}
+
+#main h2 {
+  font-size: 10.5pt;
+  font-weight: 700;
+  color: var(--main-header-color);
+  border-bottom: 2px solid var(--main-divider);
+  padding-bottom: 1.5mm;
+  margin: 5mm 0 3mm 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+#main > div:first-child h2 {
+  margin-top: 0;
+}
+
+/* History entries */
+.historytable {
+  display: flex;
+  flex-direction: column;
+}
+
+.history-entry {
+  display: grid;
+  grid-template-columns: 22mm 1fr;
+  gap: 3mm;
+  margin-bottom: 3mm;
+}
+
+.timerow {
+  padding-top: 0.5mm;
+}
+
+.timeframe {
+  font-size: 8pt;
+  color: var(--main-muted);
+  line-height: 1.4;
+}
+
+.contentrow h3 {
+  font-size: 10pt;
+  font-weight: 700;
+  color: var(--main-color);
+  margin-bottom: 0.5mm;
+}
+
+.company {
+  font-size: 8.5pt;
+  color: var(--main-muted);
+  font-style: italic;
+  margin-bottom: 1.5mm;
+}
+
+.company a {
+  color: var(--main-muted);
+  text-decoration: none;
+}
+
+.contentrow ul {
+  margin: 0;
+  padding-left: 4mm;
+  list-style: disc;
+}
+
+.contentrow li {
+  font-size: 8.5pt;
+  color: var(--main-color);
+  margin-bottom: 0.5mm;
+  line-height: 1.4;
+}
+
+/* Projects */
+.projecttable {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5mm;
+}
+
+.project-entry {
+  display: grid;
+  grid-template-columns: 35mm 1fr;
+  gap: 1.5mm 4mm;
+  margin-bottom: 0;
+  align-items: start;
+}
+
+.namerow {
+  display: flex;
+  flex-direction: column;
+  gap: 1mm;
+}
+
+.proj-name a,
+.proj-show a {
+  display: flex;
+  align-items: center;
+  gap: 1.5mm;
+  text-decoration: none;
+  color: var(--main-header-color);
+  font-size: 8.5pt;
+  font-weight: 500;
+}
+
+.proj-name a p,
+.proj-show a p {
+  margin: 0;
+}
+
+.proj-name img,
+.proj-show img {
+  height: 1em;
+  width: 1em;
+  vertical-align: middle;
+  opacity: 1;
+}
+
+.contentrow p {
+  font-size: 8.5pt;
+  color: var(--main-color);
+  line-height: 1.4;
+  margin-bottom: 1.5mm;
+}
+
+.keywords {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1mm;
+}
+
+.keyword {
+  font-size: 7pt;
+  background: var(--main-header-color);
+  color: var(--sb-color);
+  padding: 0.5mm 2mm;
+  border-radius: 2px;
+}
+
+/* Zivildienst + Referenzen */
+.half-row {
+  display: flex;
+  gap: 6mm;
+}
+
+.half-row h2 {
+  margin-top: 0;
+}
+
+#civilservice {
+  flex: 2;
+}
+
+#references {
+  flex: 1;
+}
+
+#civilservice .position {
+  font-weight: 600;
+  font-size: 8.5pt;
+}
+
+#civilservice .contentrow p {
+  margin-bottom: 0;
+}
+
+#civilservice .history-entry {
+  margin-bottom: 1mm;
+}
+
+#references p {
+  font-size: 8.5pt;
+  color: var(--main-muted);
+  margin-bottom: 2mm;
+}
+
+@page {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  body {
+    background: white;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    margin: 0;
+  }
+}

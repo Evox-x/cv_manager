@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+    <meta charset="utf-8">
+    <title>{{basics.name}} - CV</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="page">
+        <aside id="sidebar">
+            <div id="name">
+                <h1>{{basics.name}}</h1>
+                <p>{{basics.label}}</p>
+            </div>
+
+            <div id="contact">
+                <h2>Kontakt</h2>
+
+                <h3>Adresse</h3>
+                <p>{{basics.location.address}}</p>
+                <p>{{basics.location.postalCode}} {{basics.location.city}}</p>
+
+                <h3>Telefon</h3>
+                <p>{{basics.phone}}</p>
+
+                <h3>E-Mail</h3>
+                <p>{{basics.email}}</p>
+            </div>
+
+            <div id="skills">
+                <h2>Skills</h2>
+                <ul>
+                    {{#skills}}
+                    <li>{{.}}</li>
+                    {{/skills}}
+                </ul>
+            </div>
+
+            <div id="technologies">
+                <h2>Technologien</h2>
+                {{#technologies}}
+                <div class="programmingbox">
+                    <p>{{name}}</p>
+                    <div class="programmingbar">
+                        <div class="programmingbar-fill level-{{level}}"></div>
+                    </div>
+                </div>
+                {{/technologies}}
+            </div>
+
+            <div id="languages">
+                <h2>Sprachen</h2>
+                <div class="language-table">
+                    {{#languages}}
+                    <div class="language-name">{{name}}</div>
+                    <div class="language-fluency">{{fluency}}</div>
+                    {{/languages}}
+                </div>
+            </div>
+
+            <div id="profiles">
+                <h2>Profile</h2>
+                {{#basics.profiles}}
+                <div class="profile-entry">
+                    <div class="profile-network">{{network}}</div>
+                    <div class="profile-name">
+                        <a href="{{url}}" target="_blank">
+                            <img src="/resources/img/github.svg">
+                            <p>{{username}}</p>
+                        </a>
+                    </div>
+                </div>
+                {{/basics.profiles}}
+            </div>
+        </aside>
+
+        <!-- -----------MAIN----------------- -->
+        <main id="main">
+            <div id="summary">
+                <blockquote>
+                    {{basics.summary}}
+                </blockquote>
+            </div>
+
+            <div id="work">
+                <h2>Berufserfahrung</h2>
+                <div class="historytable">
+                    {{#work}}
+                    <div class="history-entry">
+                        <div class="timerow">
+                            <p class="timeframe">{{startDate}} – {{endDate}}</p>
+                        </div>
+                        <div class="contentrow">
+                            <h3>{{position}}</h3>
+                            <p class="company">
+                                <a href="{{url}}" target="_blank">{{name}}</a>
+                            </p>
+                            <ul>
+                                {{#tasks}}
+                                <li>{{.}}</li>
+                                {{/tasks}}
+                            </ul>
+                        </div>
+                    </div>
+                    {{/work}}
+                </div>
+            </div>
+
+            <div id="education">
+                <h2>Ausbildung</h2>
+                <div class="historytable">
+                    {{#education}}
+                    <div class="history-entry">
+                        <div class="timerow">
+                            <p class="timeframe">{{startDate}} – {{endDate}}</p>
+                        </div>
+                        <div class="contentrow">
+                            <h3>{{studyType}} {{area}}</h3>
+                            <p class="company">
+                                <a href="{{url}}" target="_blank">{{institution}}</a>
+                            </p>
+                        </div>
+                    </div>
+                    {{/education}}
+                </div>
+            </div>
+
+            <div id="projects">
+                <h2>Projekte</h2>
+                <div class="projecttable">
+                    {{#projects}}
+                    <div class="project-entry">
+                        <div class="namerow">
+                            <div class="proj-name">
+                                <a href="{{url}}" target="_blank">
+                                    <img src="/resources/img/internet.svg">
+                                    <p>{{name}}</p>
+                                </a>
+                            </div>
+                            {{#showcase}}
+                            <div class="proj-show">
+                                <a href="{{showcase}}" target="_blank">
+                                    <img src="/resources/img/youtube.svg">
+                                    <p>Showcase</p>
+                                </a>
+                            </div>
+                            {{/showcase}}
+                        </div>
+
+                        <div class="contentrow">
+                            <p>{{description}}</p>
+                            <div class="keywords">
+                                {{#keywords}}
+                                <span class="keyword">{{.}}</span>
+                                {{/keywords}}
+                            </div>
+                        </div>
+                    </div>
+                    {{/projects}}
+                </div>
+            </div>
+
+            <div class="half-row">
+                <div id="civilservice">
+                    <h2>Zivildienst (abgeschlossen)</h2>
+                    <div class="historytable">
+                        {{#civilservice}}
+                        <div class="history-entry">
+                            <div class="timerow">
+                                <p class="timeframe">{{year}}</p>
+                                <p class="timeframe">{{days}} Tage</p>
+                            </div>
+                            <div class="contentrow">
+                                <p class="position">{{position}}</p>
+                                <p class="company">
+                                    <a href="{{url}}" target="_blank">{{name}}</a>
+                                </p>
+                            </div>
+                        </div>
+                        {{/civilservice}}
+                    </div>
+                </div>
+
+                <div id="references">
+                    <h2>Referenzen</h2>
+                    <div class="halftable">
+                        {{#references}}
+                        <p>{{name}}</p>
+                        {{/references}}
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>

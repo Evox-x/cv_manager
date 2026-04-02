@@ -1,0 +1,216 @@
+{
+    "basics": {
+        "name": "Sven Christen",
+        "label": "",
+        "image": "",
+        "email": "sven.christen.application@gmail.com",
+        "phone": "+41 79 344 95 73",
+        "url": "",
+        "summary": "Informatikstudent mit Fokus auf praxisnahe Softwareentwicklung und Projekte. Erfahrung im Betrieb und in der Administration von Backend-Systemen sowie in der Entwicklung von Webanwendungen, Mobile Apps und DevOps-Projekten. Besonderes Interesse an benutzerzentriertem Design und der Entwicklung effizienter, skalierbarer Lösungen.",
+        "location": {
+            "address": "Mattenweg 21",
+            "postalCode": "4802",
+            "city": "Strengelbach",
+            "countryCode": "CH",
+            "region": "Aargau"
+        },
+        "profiles": [
+            {
+                "network": "GitHub",
+                "username": "Evox-x",
+                "url": "https://github.com/Evox-x"
+            }
+        ]
+    },
+    "work": [
+        {
+            "name": "Alogis AG - Brittnau",
+            "position": "Junior Web Developer",
+            "url": "https://www.alogis.ch/",
+            "startDate": "08/2019",
+            "endDate": "07/2020",
+            "tasks": [
+                "Weiterentwicklung von Webseiten und Webtools mit HTML5, CSS, ColdFusion, Lucee",
+                "Mitarbeiten am hauseigenen Content-Management-System bWise",
+                "Erstellen von Modulen zur Verwaltung von Datenbankinhalten",
+                "IPA: Entwickeln einer Mobile-Web-App (Registrierung und Verwaltung von Sportschiess-Events)"
+            ]
+        },
+        {
+            "name": "Eniwa AG - Aarau",
+            "position": "Mitarbeit bei der Einführung und Verteilung neuer Laptops",
+            "url": "https://eniwa.ch/",
+            "startDate": "02/2022",
+            "endDate": "03/2022",
+            "tasks": [
+                "Aufsetzen von neuen Arbeits-Laptops",
+                "Anpassen von PowerShell Scripts"
+            ]
+        }
+    ],
+    "education": [
+        {
+            "institution": "Fachhochschule Nordwestschweiz",
+            "url": "https://www.fhnw.ch",
+            "area": "Informatik",
+            "studyType": "Bachelor of Science",
+            "startDate": "08/2024",
+            "endDate": "09/2026",
+            "courses": [
+                ""
+            ]
+        },
+        {
+            "institution": "Informatikmittelschule Aarau",
+            "url": "https://www.altekanti.ch/informatikmittelschule/kurzportraet",
+            "area": "",
+            "studyType": "Informatiker Appl. EFZ & Berufsmaturität Wirtschaft",
+            "startDate": "08/2017",
+            "endDate": "08/2021",
+            "courses": [
+                ""
+            ]
+        }
+    ],
+    "civilservice": [
+        {
+            "name": "aarReha Schinznach",
+            "position": "Patientenbegleitung",
+            "year": "2024 + 2023",
+            "days": "46 + 66",
+            "url": "https://aarreha.ch/"
+        },
+        {
+            "name": "aarReha Zofingen",
+            "position": "Patientenbegleitung",
+            "year": "2021",
+            "days": "72",
+            "url": "https://aarreha.ch/"
+        },
+        {
+            "name": "Kantonsspital Aarau",
+            "position": "Pflegehilfe Kindernotfall",
+            "year": "2020",
+            "days": "181",
+            "url": "https://www.ksa.ch"
+        }
+    ],
+    "skills": [
+        "Web Development in verschiedenen frameworks wie React, Spring und .NET",
+        "System Administration von Webservern auf Linux",
+        "Maintenance von Kubernetes Cluster auf Azure",
+        "Mobile App development",
+        "Agiles Software Management in Scrum als Dev sowie PO",
+        "User Centered Design"
+    ],
+    "technologies": [
+        { "name": "Java", "level": 5 },
+        { "name": "JavaScript", "level": 5 },
+        { "name": "HTML/CSS", "level": 5 },
+        { "name": "C#", "level": 3 },
+        { "name": "Haskell", "level": 3 },
+        { "name": "Flutter", "level": 2 },
+
+        { "name": "MySQL / MongoDB", "level": 4 },
+        { "name": "Docker, Kubernetes, Helm, CI/CD", "level": 3 }
+    ],
+    "languages": [
+        {
+            "name": "Deutsch",
+            "fluency": "Muttersprache"
+        },
+        {
+            "name": "Englisch",
+            "fluency": "C2"
+        },
+        {
+            "name": "Französisch",
+            "fluency": "B1"
+        }
+    ],
+    "references": [
+        {
+            "name": "Auf Anfrage",
+            "reference": ""
+        }
+    ],
+    "projects": [
+        {
+            "name": "explAIner",
+            "description": "AI Tutorial Generator Prototype für RULER.game",
+            "keywords": [
+                "HTML",
+                "CSS",
+                "JavaScript",
+                "AI",
+                "PromptEngineering",
+                "RAG"
+            ],
+            "url": "https://github.com/repenning/ruler.game/tree/explainer",
+            "showcase": "https://www.youtube.com/watch?v=uV7wFLXXHvw"
+        },
+        {
+            "name": "Java Webframework",
+            "description": "Ein selbstgemachtes Webframework stark inspiriert von Spring",
+            "keywords": [
+                "Java",
+                "Webframework",
+                "HTML",
+                "CSS"
+            ],
+            "url": "https://github.com/orgs/fhnw-devops-intro-chatbots/repositories",
+            "showcase": "https://www.youtube.com/watch?v=G4z9L5zKNZE&t=1s"
+        },
+        {
+            "name": "Devops Chatbots",
+            "description": "Entwicklung und Wartung von 2 Chatbots, die miteinander kommunizieren",
+            "keywords": [
+                "K8S",
+                "AKS",
+                "Docker",
+                "Helm-Chart",
+                "Argo",
+                "Grafana",
+                "C#",
+                ".NET-core"
+            ],
+            "url": "https://github.com/orgs/fhnw-devops-intro-chatbots/repositories",
+            "showcase": ""
+        },
+        {
+            "name": "GravitySwap",
+            "description": "Ein 2d Puzzle-Plattformer Videogame",
+            "keywords": [
+                "C#",
+                "Unity"
+            ],
+            "url": "https://github.com/Evox-x/Gravity_Swap",
+            "showcase": "https://www.youtube.com/watch?v=G4z9L5zKNZE&t=1s"
+        },
+        {
+            "name": "Do Premades win more in LoL?",
+            "description": "Eine Visualisierung-Website die sich dieser Frage widmet",
+            "keywords": [
+                "HTML5",
+                "CSS",
+                "JavaScript",
+                "D3",
+                "mySQL"
+            ],
+            "url": "https://github.com/Evox-x/LoL_PremadeWinrateAnalysis",
+            "showcase": "https://www.youtube.com/watch?v=nGmw4X9WegA"
+        },
+        {
+            "name": "KnowledgeMatch",
+            "description": "Eine Multi-Plattform Mobile-App zum gegenseitigen unterstützen im Studium!",
+            "keywords": [
+                "Flutter",
+                "mySQL",
+                "REST",
+                "Mobile development"
+            ],
+            "url": "https://github.com/orgs/knowledgematch/repositories",
+            "showcase": "https://web0.fhnw.ch/ht/informatik/ip34/25vt/knowledgematch/index.html"
+        }
+    ]
+}
